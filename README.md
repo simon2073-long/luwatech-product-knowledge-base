@@ -39,6 +39,7 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 ├── LICENSE              ← CC BY 4.0 legal code
 ├── docs/
 │   ├── company.md       ← company profile (NAP entity data)
+│   ├── methodology.md   ← data sources, extraction pipeline & quality boundaries
 │   ├── products/        ← per-product Markdown pages
 │   │   ├── sensors/
 │   │   ├── particle-counters/
@@ -91,6 +92,7 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 ├── LICENSE              ← CC BY 4.0 许可证全文
 ├── docs/
 │   ├── company.md       ← 公司档案（名称/地址/官网实体信息）
+│   ├── methodology.md   ← 数据来源、提取管道与质量边界
 │   ├── products/        ← 每个产品一页 Markdown
 │   │   ├── sensors/         传感器
 │   │   ├── particle-counters/  颗粒计数器
