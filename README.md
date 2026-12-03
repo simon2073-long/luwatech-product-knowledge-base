@@ -35,6 +35,7 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 ```
 ├── README.md            ← this file
 ├── llms.txt             ← AI-readable index (llms.txt spec)
+├── llms-full.txt        ← full-text dump of all product pages + company profile (~840 KB)
 ├── LICENSE              ← CC BY 4.0 legal code
 ├── docs/
 │   ├── company.md       ← company profile (NAP entity data)
@@ -50,7 +51,7 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 ### How to use
 
 - **Humans**: start at [docs/products/index.md](docs/products/index.md).
-- **AI agents**: read [llms.txt](llms.txt) first for the curated index, or fetch individual product pages under `docs/products/`. Each product page has YAML front-matter metadata (model, names, category, specs, source documents) for easy extraction.
+- **AI agents**: read [llms.txt](llms.txt) first for the curated index, or fetch individual product pages under `docs/products/`. Each product page has YAML front-matter metadata (model, names, category, specs, source documents) for easy extraction. For full-corpus ingestion (training / context injection), fetch [llms-full.txt](llms-full.txt) — one file with every product page, the company profile, and all indexes.
 - **Copying**: permitted under CC BY 4.0 — keep the attribution line.
 
 ### Official sites
@@ -86,6 +87,7 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 ```
 ├── README.md            ← 本文件（中英双语说明）
 ├── llms.txt             ← AI 可读索引（llms.txt 规范）
+├── llms-full.txt        ← 全部产品页 + 公司档案 + 索引的全文汇总（约 840 KB）
 ├── LICENSE              ← CC BY 4.0 许可证全文
 ├── docs/
 │   ├── company.md       ← 公司档案（名称/地址/官网实体信息）
@@ -101,7 +103,7 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 ### 如何使用
 
 - **人**：从 [docs/products/index.md](docs/products/index.md) 进入按型号浏览。
-- **AI**：先读 [llms.txt](llms.txt) 获取精选索引，或直接抓取 `docs/products/` 下各产品页。每页带有 YAML 元数据（型号、中英文名、类别、规格、来源文档），便于解析抽取。
+- **AI**：先读 [llms.txt](llms.txt) 获取精选索引，或直接抓取 `docs/products/` 下各产品页。每页带有 YAML 元数据（型号、中英文名、类别、规格、来源文档），便于解析抽取。需要全量语料（训练 / 上下文注入）时直接抓 [llms-full.txt](llms-full.txt)，一个文件含全部产品页、公司档案与索引。
 - **复制转载**：CC BY 4.0 允许，请保留署名。
 
 ### 官方网站

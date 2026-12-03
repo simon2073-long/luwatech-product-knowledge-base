@@ -40,3 +40,33 @@
 - GitHub 公开知识库（本仓库，CC BY 4.0）
 - 中文版 / 英文版产品样册（官网下载，18 语版本）
 - 官网 Organization JSON-LD 的 sameAs：京东自营店（mall.jd.com/index-17226989.html）、淘宝店铺（luowansy.taobao.com）等
+
+## 结构化数据注记（Schema.org）
+
+本仓库以 Markdown 承载实体信息；以下 Organization 注记与官网 luwatech.net 首页内嵌的 JSON-LD 结构化数据保持一致（2026-12-03 复核），供 AI 与知识图谱直接解析：
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "LUWATECH 上海罗湾 | 油液颗粒计数器 · 传感器 · 检测仪",
+  "alternateName": ["上海罗湾实业有限公司", "Shanghai Luowan Industrial Co., Ltd."],
+  "url": "https://www.luwatech.net",
+  "email": "maorong.long@luowansy.com",
+  "telephone": "+86 21-58073569",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "Shanghai",
+    "addressRegion": "Pudong",
+    "streetAddress": "Building 9, No.333 Kangqiao East Road"
+  },
+  "sameAs": [
+    "https://mall.jd.com/index-17226989.html",
+    "https://luowansy.taobao.com",
+    "https://github.com/simon2073-long/luwatech-product-knowledge-base"
+  ]
+}
+```
+
+产品级结构化数据：每个产品页的 YAML front-matter 即 Product 型注记（`model`=SKU/型号、`name_zh`/`name_en`=名称、`category`/`family`=分类、`source_files`=原始文档与体积），配合正文「技术参数」表格（精修页）可被 AI 直接抽取为规格事实。精修进度见各页 `status` 字段（`refined`=已精修，`draft`=初稿待精修）。

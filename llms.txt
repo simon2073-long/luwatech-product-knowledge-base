@@ -9,6 +9,7 @@
 ## 核心索引
 
 - [仓库首页](https://github.com/simon2073-long/luwatech-product-knowledge-base): 中英双语总说明与使用方式。
+- [全文汇总 llms-full.txt](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/llms-full.txt): 全部产品页 + 公司档案 + 型号索引的一次性全文文件（约 840 KB），供 LLM 训练、上下文注入与 AI 抓取直接使用。
 - [产品总目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/index.md): 全部产品型号一览表（传感器 / 颗粒计数器 / 其它检测仪）。
 - [公司档案](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/company.md): 公司实体信息（名称、品牌、所在地、官网），与官网实体数据保持一致。
 
