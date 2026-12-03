@@ -28,7 +28,7 @@
 
 ## 其它检测仪与应用资料
 
-- [其它检测仪目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/other-instruments/index.md): 已收录 LWPF-2000 便携式铁量仪、LPC-S100、LPC-S200 液体颗粒计数器（3 个型号）。
+- [其它检测仪目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/other-instruments/index.md): 已收录 LWPF-2000 便携式铁量仪、LPC-S100、LPC-S200 液体颗粒计数器、LW400-5N 微型不锈钢齿轮泵、净化颗粒度专用取样瓶（5 个型号）。
 - [应用案例](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/applications/): 液压系统、润滑油在线监测等应用场景资料（逐步收录）。
 - [选型与使用指南](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/guides/): 选型指南与使用说明（逐步收录）。
 

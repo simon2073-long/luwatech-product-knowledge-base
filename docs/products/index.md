@@ -2,7 +2,7 @@
 
 > 本目录由脚本自动生成（2026-12-03）。各型号独立技术资料页为转档初稿（draft），结构化参数与英文简介在精修阶段逐步完善。
 >
-> 收录产品型号：**67** 个（来源：《罗湾公司产品技术资料 2026 可发布版》资料集，分批次收录中）。
+> 收录产品型号：**69** 个（来源：《罗湾公司产品技术资料 2026 可发布版》资料集，分批次收录中）。
 
 ## 传感器 · sensors
 
@@ -84,10 +84,12 @@
 
 ## 其它检测仪 · other-instruments
 
-*铁量仪等其它油液检测仪器*（3 个型号）
+*铁量仪等其它油液检测仪器*（5 个型号）
 
 | 型号 | 名称 | 页面 |
 |---|---|---|
 | LPC-S100 | LPC-S100 液体颗粒计数器 | [查看](other-instruments/lpc-s100.md) |
 | LPC-S200 | LPC-S200 液体颗粒计数器 | [查看](other-instruments/lpc-s200.md) |
+| LW400-5N | LW400-5N 微型不锈钢齿轮泵 | [查看](other-instruments/lw400-5n.md) |
 | LWPF-2000 | LWPF-2000 便携式铁量仪 | [查看](other-instruments/lwpf-2000.md) |
+| SAMPLING-BOTTLES | 净化颗粒度专用取样瓶 | [查看](other-instruments/sampling-bottles.md) |
