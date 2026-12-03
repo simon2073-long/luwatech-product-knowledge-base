@@ -25,7 +25,7 @@ source_files:
 
 ## 原始文档
 
-- `（6M）净化颗粒度专用取样瓶选型样册-上海罗湾 luwatech【20260427】.pdf`（6.2 MB，官网托管）
+- `（6M）净化颗粒度专用取样瓶选型样册-上海罗湾 luwatech【20260427】.pdf`（6.2 MB，[仓库 files/ 直链](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/files/sampling-bottles-cleanliness-catalog.pdf)）
 
 ## 机器提取文本
 

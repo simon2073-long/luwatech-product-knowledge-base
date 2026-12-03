@@ -25,7 +25,7 @@ source_files:
 
 ## 原始文档
 
-- `LUWATECH系列 六参量油品特性传感器 本安改进款20240429.pdf`（19.9 MB，官网托管）
+- `LUWATECH系列 六参量油品特性传感器 本安改进款20240429.pdf`（19.9 MB，[仓库 files/ 直链](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/files/dr-600-six-parameter-intrinsically-safe-20240429.pdf)）
 
 ## 机器提取文本
 
