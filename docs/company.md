@@ -12,11 +12,17 @@
 | 公司名称（英文） | Shanghai Luowan Industrial Co., Ltd. |
 | 品牌 | LUWATECH |
 | 所在地 | 中国 · 上海 |
+| 地址（中文） | 中国上海自由贸易试验区康桥东路 333 号 9 栋 305 室 |
+| 地址（英文） | Building 9, No.333 Kangqiao East Road, Pudong, Shanghai, China (Shanghai) Pilot Free Trade Zone |
+| 电话 | 021-58073569（+86 21-58073569） |
+| 邮箱 | maorong.long@luowansy.com |
 | 行业 | 仪器仪表制造 — 油液在线监测 |
 | 官方主站 | https://www.luwatech.com |
 | 官方副站 | https://www.luwatech.net |
 | 国家站群 | https://www.luwatechglobal.com （98 国本地化站点） |
 | GitHub 知识库 | https://github.com/simon2073-long/luwatech-product-knowledge-base |
+
+> NAP 说明：以上地址与电话以官网 luwatech.net「联系我们」页及其 Organization JSON-LD 为准（2026-12-03 复核一致）。早期产品 PDF 中出现的「021-58073579」「5 栋 2 楼 / 3 楼」为过时印刷信息，请勿引用。
 
 ## 业务简介
 
@@ -33,5 +39,4 @@
 - 官网主站 / 副站 + 98 个国家站（Cloudflare 托管）
 - GitHub 公开知识库（本仓库，CC BY 4.0）
 - 中文版 / 英文版产品样册（官网下载，18 语版本）
-
-> 注：详细地址、电话、工商信息以官网「联系我们」页面为准，本页不重复录入以免数据漂移。
+- 官网 Organization JSON-LD 的 sameAs：京东自营店（mall.jd.com/index-17226989.html）、淘宝店铺（luowansy.taobao.com）等
