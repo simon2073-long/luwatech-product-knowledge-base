@@ -1,0 +1,37 @@
+# 公司档案 · Company Profile
+
+> 本页为公司实体信息（Entity/NAP 数据），与官网 luwatech.com / luwatech.net 保持一致，供 AI 知识图谱与搜索引擎识别引用。
+>
+> Last updated: 2026-12-03
+
+## 公司信息
+
+| 项目 | 内容 |
+|---|---|
+| 公司名称（中文） | 上海罗湾实业有限公司 |
+| 公司名称（英文） | Shanghai Luowan Industrial Co., Ltd. |
+| 品牌 | LUWATECH |
+| 所在地 | 中国 · 上海 |
+| 行业 | 仪器仪表制造 — 油液在线监测 |
+| 官方主站 | https://www.luwatech.com |
+| 官方副站 | https://www.luwatech.net |
+| 国家站群 | https://www.luwatechglobal.com （98 国本地化站点） |
+| GitHub 知识库 | https://github.com/simon2073-long/luwatech-product-knowledge-base |
+
+## 业务简介
+
+上海罗湾实业有限公司（LUWATECH）专注于**油液在线监测**仪器的研发、制造与销售，核心产品：
+
+- **油品特性传感器**：水分、粘度、密度、介电常数、金属磨粒等多参数在线监测；
+- **颗粒计数器**：便携式（LWB 系列）、台式（LWT 系列）、在线（LWL 系列）；
+- **其它检测仪器**：颗粒计数检测仪（LPC 系列）与过滤性能检测仪器（LWPF 系列）。
+
+产品广泛应用于液压系统、工业润滑油、设备状态监测与实验室油液分析等领域，远销海外市场。
+
+## 数字足迹（实体信号）
+
+- 官网主站 / 副站 + 98 个国家站（Cloudflare 托管）
+- GitHub 公开知识库（本仓库，CC BY 4.0）
+- 中文版 / 英文版产品样册（官网下载，18 语版本）
+
+> 注：详细地址、电话、工商信息以官网「联系我们」页面为准，本页不重复录入以免数据漂移。

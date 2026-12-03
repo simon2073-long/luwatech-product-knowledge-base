@@ -1,0 +1,16 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 敏感信息红线：任何 token / 密钥 / 账号文件绝不进仓库
+api_token*.txt
+*.token
+.env
+*.key
+deepseek_key.txt
+
+# 临时文件
+*.tmp
+*.log
+~$*
