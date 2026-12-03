@@ -20,13 +20,13 @@ All content is licensed under [CC BY 4.0](LICENSE): anyone (human or AI) may cop
 
 | Family | Category | Series |
 |---|---|---|
-| **Sensors** 传感器 | Oil quality & wear-debris sensors | DR-400/500/700/800, HWR-330AB/350/380M/550/560M/580M, LWF-800, LWO-330/800, LWTD-900/1001/1008/1009/1028, LWTX-100/4500/4501/4502/4503, S1000, S400 (thread version 螺纹款), 六参量系列, 含水率传感器, 金属屑末在线监测系统 |
-| **Particle counters** 颗粒计数器 | Portable 便携式 | S41, LWB-2/3/5/6/7/8/9/11/12/13/15/21 |
+| **Sensors** 传感器 | Oil quality & wear-debris sensors | DR-400/500/700/800, HWR-330AB/350/380M/550/560M/580M, LWF-800, LWO-330/800, LWTD-900/1001/1008/1009/1028, LWTX-07/100/4500/4501/4502/4503, DM4500, S1000, S400 (thread version 螺纹款), 六参量系列, 含水率传感器, 金属屑末在线监测系统 |
+| **Particle counters** 颗粒计数器 | Portable 便携式 | S41, LWB-2/3/5/6/6S/7/8/9/11/12/13/15/21 |
 | | Benchtop 台式 | LWT-2A/3/5 |
 | | Online 在线 | LWL-3/4/5/6/6S/7/8/9/10/11/12/15/16/18, LWU series |
-| **Other instruments** 其它检测仪 | Iron content meters | LWPF-2000 便携式铁量仪 |
+| **Other instruments** 其它检测仪 | Iron content meters | LWPF-2000 便携式铁量仪, LPC-S100, LPC-S200 |
 
-> 62 models published (draft pages). More models from the source archives (DM4500, DR-600, HWR-330, LWTX-07/26/39, LPC series, etc.) are being added in later batches.
+> 67 models published (draft pages). More models from the source archives (DR-600, HWR-330, LWTX-26/39, etc.) are being added in later batches.
 
 See [docs/products/index.md](docs/products/index.md) for the full index with links to per-product pages.
 
@@ -73,11 +73,11 @@ See [docs/products/index.md](docs/products/index.md) for the full index with lin
 
 | 类别 | 系列 |
 |---|---|
-| **传感器** | DR-400/500/700/800、HWR-330AB/350/380M/550/560M/580M、LWF-800、LWO-330/800、LWTD-900/1001/1008/1009/1028、LWTX-100/4500/4501/4502/4503、S1000、S400（含螺纹款）、六参量系列、含水率传感器、金属屑末在线监测系统 |
-| **颗粒计数器** | 便携式：S41、LWB-2/3/5/6/7/8/9/11/12/13/15/21；台式：LWT-2A/3/5；在线：LWL-3/4/5/6/6S/7/8/9/10/11/12/15/16/18、LWU系列 |
-| **其它检测仪** | LWPF-2000 便携式铁量仪 |
+| **传感器** | DR-400/500/700/800、HWR-330AB/350/380M/550/560M/580M、LWF-800、LWO-330/800、LWTD-900/1001/1008/1009/1028、LWTX-07/100/4500/4501/4502/4503、DM4500、S1000、S400（含螺纹款）、六参量系列、含水率传感器、金属屑末在线监测系统 |
+| **颗粒计数器** | 便携式：S41、LWB-2/3/5/6/6S/7/8/9/11/12/13/15/21；台式：LWT-2A/3/5；在线：LWL-3/4/5/6/6S/7/8/9/10/11/12/15/16/18、LWU系列 |
+| **其它检测仪** | LWPF-2000 便携式铁量仪、LPC-S100、LPC-S200 |
 
-> 已收录 **62 个型号**（初稿页面）。源资料中的更多型号（DM4500、DR-600、HWR-330、LWTX-07/26/39、LPC 系列等）将在后续批次陆续收录。
+> 已收录 **67 个型号**（初稿页面）。源资料中的更多型号（DR-600、HWR-330、LWTX-26/39 等）将在后续批次陆续收录。
 
 完整索引见 [docs/products/index.md](docs/products/index.md)。
 

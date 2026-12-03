@@ -470,3 +470,311 @@ LWB-2
    
 LWB-2
 ```
+
+### 来源文件：LWB-2 便携式油液清洁度检测仪产技术资料202309.pdf
+
+```text
+LWB-2
+
+               
+
+
+ 333  5
+TEL13917337146  021-58073569
+E-mailmaorong.long@luowansy.com
+http://www.luwatech.com
+http://luowansy.1688.com
+http://www.luwatech.com.cn
+
+
+
+LWB-2
+
+
+
+
+ 
+   
+  
+  
+
+
+
+ 
+
+ 
+
+ 
+
+  
+
+ 
+
+
+
+       
+
+
+
+
+ 
+ 
+   
+  
+
+
+ 
+ 
+ 
+   
+  
+  
+  
+  
+ 
+
+
+ 
+ 
+   
+  
+ 
+
+LWB-2
+
+
+
+      LWB-2  ISO11171I/SO4402 
+Light Extinction 1m  4mC
+ 
+
+       A 
+  E  a
+  E0 
+
+            E0= -(a/A)�E (V)
+       d  E  10V
+
+             E0= -(a/A)�E (V)
+               = -[�(d/2)2]/A�10 (V)
+               = -(d2/4A)�10 (V)
+               = -7.854�d2/A (V)
+
+      
+
+      
+
+        
+
+    
+
+        
+
+    
+
+
+
+                 
+
+        
+            
+                              
+   LWB-2                      
+
+                              
+
+                               
+                                INLET
+                              
+                               DC 24V
+                              
+                                  COM
+                              
+                               ON/OFF
+                               
+                               OUTLET
+ 
+ 
+
+     ,
+     ISO4406NAS1638SAE4095
+     GJB420AGJB420BGB/T14039
+     OCT17216
+
+          GB/T21540 
+     ISO4402 GB/T18854
+     
+
+ 10.1
+     
+
+ 
+ 
+
+     u
+ 
+
+     U
+ RS485
+
+     
+ 
+ 
+
+     PPM
+ 
+
+     
+ 
+  
+
+     
+   
+   LWB-2
+
+   
+
+  
+ 0-150mL/min
+   1m  4mc
+ 350cSt
+ 0.1-0.5Mpa(40Mpa)
+ 1-500m
+ 1000U
+ 10000-40000/ml
+ 1-100ml
+ �0.3
+ IP56
+ T1.1-1002.13.30s
+ aw1. 1-100%RH2.1%RH3.30s
+ AH1.1-350ppm2.1ppm3.30s
+ 1-24
+ 0-80�C
+ -20-60�C
+ AC 220V�10%50/60HzDC12-40V
+ 6.0kg
+ 435x343x150mm
+
+LWB-2
+
+
+
+      1SO4406 NAS1638SAE4095GJB420AGJB420BOCT17216 GB/14039
+
+ 
+
+ 
+
+NAS1638   ISO4406-1999 
+GJB420A   GJB420B 
+
+SAE4059E  GOST17216
+
+LWB-2
+
+ 
+
+                      LWB-2
+
+       3                              
+                             041MP   040MP 
+                             00.6MP   040MP 
+ LWB-2                               
+INLET                                 
+                                     M16*2  
+                                       M14
+                                     M12)*1.5*12   
+                                           
+                                      
+  
+  LWB-2
+
+ 
+
+        
+  
+  
+
+          
+   300    
+   
+   
+   
+   
+
+         LWB-2 
+   
+   
+
+ 
+ QYQ-1
+ 
+  
+
+
+
+
+
+
+
+
+LWB-2
+
+
+
+       12  36 
+ 
+
+
+
+      "
+"GBWE)120017ACFTD  GBWE)120083 MTD 
+
+
+
+      ""
+""
+""
+
+LWB-2
+
+
+
+      
+
+ 3
+
+       
+ 
+ 
+
+
+       12 
+ 
+
+
+
+       24 
+  3 10
+ 
+ 
+
+      
+
+
+
+      
+
+
+LWB-2
+
+ 
+
+  ShangHai LUWATECH Industrial CO.,LTD
+   333  5 
+  Shanghai Pudong NewArea kangQiao east road 333
+  TELFAX:021-58073569 TEL13917337146
+  E-mailmaorong.long@luowansy.com QQ:963916134
+  https://luwatech.1688.com
+  http://www.luwatech.com
+```

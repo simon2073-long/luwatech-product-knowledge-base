@@ -14,21 +14,21 @@
 
 ## 传感器（油品特性传感器与磨粒传感器）
 
-- [传感器目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/sensors/index.md): 型号列表与系列说明（30 个型号）。
-- 已收录：DR-400/500/700/800、HWR-330AB/350/380M/550/560M/580M、LWF-800、LWO-330/800、LWTD-900/1001/1008/1009/1028、LWTX-100/4500/4501/4502/4503、S1000、S400（含螺纹款）、六参量系列（含本安改进款）、含水率传感器、金属屑末在线监测系统。
-- 各型号独立页面位于 `docs/products/sensors/` 目录下，含规格数据与原始文档链接。更多型号（DM4500、DR-600 本安型、LWTX-07/26/39 等）后续批次收录。
+- [传感器目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/sensors/index.md): 型号列表与系列说明（32 个型号）。
+- 已收录：DR-400/500/700/800、HWR-330AB/350/380M/550/560M/580M、LWF-800、LWO-330/800、LWTD-900/1001/1008/1009/1028、LWTX-07/100/4500/4501/4502/4503、DM4500、S1000、S400（含螺纹款）、六参量系列（含本安改进款）、含水率传感器、金属屑末在线监测系统。
+- 各型号独立页面位于 `docs/products/sensors/` 目录下，含规格数据与原始文档链接。更多型号（DR-600 本安型、LWTX-26/39 等）后续批次收录。
 
 ## 颗粒计数器（便携式 / 台式 / 在线）
 
-- [颗粒计数器目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/particle-counters/index.md): 三类别型号总表（31 个型号）。
-- 便携式：S41、LWB-2/3/5/6/7/8/9/11/12/13/15/21。
+- [颗粒计数器目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/particle-counters/index.md): 三类别型号总表（32 个型号）。
+- 便携式：S41、LWB-2/3/5/6/6S/7/8/9/11/12/13/15/21。
 - 台式：LWT-2A/3/5。
 - 在线：LWL-3/4/5/6/6S/7/8/9/10/11/12/15/16/18、LWU 系列。
 - 各型号独立页面位于 `docs/products/particle-counters/` 目录下。更多型号（2567、38S41、LWT-2 等）后续批次收录。
 
 ## 其它检测仪与应用资料
 
-- [其它检测仪目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/other-instruments/index.md): 已收录 LWPF-2000 便携式铁量仪（1 个型号）。更多型号（LPC-S100、LPC-S200 等）后续批次收录。
+- [其它检测仪目录](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/products/other-instruments/index.md): 已收录 LWPF-2000 便携式铁量仪、LPC-S100、LPC-S200 液体颗粒计数器（3 个型号）。
 - [应用案例](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/applications/): 液压系统、润滑油在线监测等应用场景资料（逐步收录）。
 - [选型与使用指南](https://raw.githubusercontent.com/simon2073-long/luwatech-product-knowledge-base/main/docs/guides/): 选型指南与使用说明（逐步收录）。
 

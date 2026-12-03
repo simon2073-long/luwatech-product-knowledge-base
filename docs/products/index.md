@@ -2,14 +2,15 @@
 
 > 本目录由脚本自动生成（2026-12-03）。各型号独立技术资料页为转档初稿（draft），结构化参数与英文简介在精修阶段逐步完善。
 >
-> 收录产品型号：**62** 个（来源：产品介绍资料 PDF 版 68 份文档）。
+> 收录产品型号：**67** 个（来源：《罗湾公司产品技术资料 2026 可发布版》资料集，分批次收录中）。
 
 ## 传感器 · sensors
 
-*油品特性传感器 / 油液在线监测传感器*（30 个型号）
+*油品特性传感器 / 油液在线监测传感器*（32 个型号）
 
 | 型号 | 名称 | 页面 |
 |---|---|---|
+| DM4500 | DM4500 铁屑传感器 | [查看](sensors/dm4500.md) |
 | DR-400 | DR-400 系列四合一油品特性传感器 | [查看](sensors/dr-400.md) |
 | DR-500 | DR-500 五合一油品特性传感器 | [查看](sensors/dr-500.md) |
 | DR-700 | DR-700 七参数油品特性传感器 | [查看](sensors/dr-700.md) |
@@ -29,6 +30,7 @@
 | LWTD-1009 | LWTD-1009 油液铁磁颗粒传感器 | [查看](sensors/lwtd-1009.md) |
 | LWTD-1028 | LWTD-1028 一体化油液在线监测传感器 | [查看](sensors/lwtd-1028.md) |
 | LWTD-900 | LWTD-900 铁磁多参量油品传感器 | [查看](sensors/lwtd-900.md) |
+| LWTX-07 | LWTX-07 铁屑传感器（型号 ZXA-07） | [查看](sensors/lwtx-07.md) |
 | LWTX-100 | LWTX-100 铁磁性颗粒传感器 | [查看](sensors/lwtx-100.md) |
 | LWTX-4500 | LWTX-4500 金属磨粒传感器 | [查看](sensors/lwtx-4500.md) |
 | LWTX-4501 | LWTX-4501 金属磨粒传感器 | [查看](sensors/lwtx-4501.md) |
@@ -43,7 +45,7 @@
 
 ## 颗粒计数器 · particle-counters
 
-*便携式 / 台式 / 在线油液颗粒计数与清洁度检测*（31 个型号）
+*便携式 / 台式 / 在线油液颗粒计数与清洁度检测*（32 个型号）
 
 | 型号 | 名称 | 页面 |
 |---|---|---|
@@ -56,6 +58,7 @@
 | LWB-3 | LWB-3 升级版便携式颗粒计数器 | [查看](particle-counters/lwb-3.md) |
 | LWB-5 | LWB-5 便携式颗粒计数器 | [查看](particle-counters/lwb-5.md) |
 | LWB-6 | LWB-6 便携式油液清洁度检测仪 | [查看](particle-counters/lwb-6.md) |
+| LWB-6S | LWB-6S 便携式颗粒计数器 | [查看](particle-counters/lwb-6s.md) |
 | LWB-7 | LWB-7 便携式颗粒计数器 | [查看](particle-counters/lwb-7.md) |
 | LWB-8 | LWB-8 高端便携式颗粒计数器 | [查看](particle-counters/lwb-8.md) |
 | LWB-9 | LWB-9 油品质量快速检测仪 | [查看](particle-counters/lwb-9.md) |
@@ -81,8 +84,10 @@
 
 ## 其它检测仪 · other-instruments
 
-*铁量仪等其它油液检测仪器*（1 个型号）
+*铁量仪等其它油液检测仪器*（3 个型号）
 
 | 型号 | 名称 | 页面 |
 |---|---|---|
+| LPC-S100 | LPC-S100 液体颗粒计数器 | [查看](other-instruments/lpc-s100.md) |
+| LPC-S200 | LPC-S200 液体颗粒计数器 | [查看](other-instruments/lpc-s200.md) |
 | LWPF-2000 | LWPF-2000 便携式铁量仪 | [查看](other-instruments/lwpf-2000.md) |
