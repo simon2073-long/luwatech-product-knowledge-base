@@ -1,6 +1,6 @@
 # 产品目录 · Product Catalog
 
-> 本目录由脚本自动生成（2026-12-03）。各型号独立技术资料页为转档初稿（draft），结构化参数与英文简介在精修阶段逐步完善。
+> 本目录由脚本自动生成（2026-12-05）。各型号独立技术资料页为转档初稿（draft），结构化参数与英文简介在精修阶段逐步完善。
 >
 > 收录产品型号：**69** 个（来源：《罗湾公司产品技术资料 2026 可发布版》资料集，分批次收录中）。
 
@@ -79,7 +79,7 @@
 | LWT-2A | LWT-2A 台式颗粒计数器 | [查看](particle-counters/lwt-2a.md) |
 | LWT-3 | LWT-3 台式颗粒计数器 | [查看](particle-counters/lwt-3.md) |
 | LWT-5 | LWT-5 台式颗粒计数器 | [查看](particle-counters/lwt-5.md) |
-| LWU-SERIES | LWU 系列颗粒计数器 | [查看](particle-counters/lwu-series.md) |
+| LWU-SERIES | LWU 系列超纯水颗粒计数器 | [查看](particle-counters/lwu-series.md) |
 | S41 | S41 便携式颗粒计数器 | [查看](particle-counters/s41.md) |
 
 ## 其它检测仪 · other-instruments
